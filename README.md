@@ -5,7 +5,7 @@
 - [Nietzschemania](https://nietzsche.apoliteia.ru/) · Портал про Ницше. Параллельные корпусы сочинений, фрагментов, писем, поиск по корпусам
 - Другие UI: [fedorov](https://fedorov.apoliteia.ru/) ·  [xslop](https://xslop.ru/) · [arcto](https://arcto.apoliteia.ru/) · [rigveda](https://rigveda.apoliteia.ru/) · [trakl](https://trakl.apoliteia.ru/)  · [podkoren](https://podkoren.apoliteia.ru/) · [casb](https://casb.apoliteia.ru) · [harms](https://harms.apoliteia.ru) · [hlebnikov](https://hlebnikov.apoliteia.ru) 
 
-Все задеплоенные проекты почти исключительно SSG (раздача статики nginx), отсюда некоторые ограничения. Готов поучаствовать в совместных проектах на тему Digital Humanities и в другом сотрудничестве.
+Все задеплоенные проекты почти исключительно SSG (раздача статики nginx), отсюда некоторые ограничения. Готов поучаствовать в совместных проектах на тему Humanities и других.
 
 ##### Desktop Apps
 - AcademyNomad · [![GitHub Logo](https://github.com/siebentod/siebentod/blob/main/assets/github.svg)](https://github.com/siebentod/AcademyNomad) · Аналог Zotero со специфическими функциями, управлением всеми документами в системе.
